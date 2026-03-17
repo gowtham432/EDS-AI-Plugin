@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EDS Block Assistant</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+
+    <!-- Header -->
+    <div class="header">
+      <h1>🤖 EDS Block Assistant</h1>
+      <div class="header-actions">
+        <div id="repo-info" class="repo-info">
+          <span id="repo-name">Detecting repo...</span>
+        </div>
+        <button id="settings-btn" title="Settings">⚙️</button>
+      </div>
+    </div>
+
+    <!-- Input Area -->
+    <div class="input-area">
+      <label for="user-input">What block do you need?</label>
+      <textarea
+        id="user-input"
+        placeholder="e.g. banner with heading and a CTA button"
+        rows="3"
+      ></textarea>
+      <button id="generate-btn">✨ Generate</button>
+    </div>
+
+    <!-- Loading -->
+    <div id="loading" class="loading hidden">
+      <span>🔄 Generating...</span>
+    </div>
+
+    <!-- Error -->
+    <div id="error" class="error hidden">
+      <span id="error-message"></span>
+    </div>
+
+    <!-- Result Area -->
+    <div id="result-area" class="result-area hidden">
+      <label>Generated Table:</label>
+      <pre id="result-output"></pre>
+      <button id="copy-btn">📋 Copy to Clipboard</button>
+      <div id="copy-success" class="copy-success hidden">
+        ✅ Copied! Paste in da.live with Ctrl+V
+      </div>
+    </div>
+
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

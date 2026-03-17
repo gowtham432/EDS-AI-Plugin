@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EDS Block Assistant — Settings</title>
+    <link rel="stylesheet" href="settings.css" />
+  </head>
+  <body>
+    <div class="settings-container">
+      <div class="settings-header">
+        <div class="settings-logo">⚡</div>
+        <h1>EDS Block Assistant</h1>
+        <p class="settings-subtitle">Settings</p>
+      </div>
+
+      <div class="settings-section">
+        <label class="settings-label" for="api-key">OpenAI API Key</label>
+        <p class="settings-hint">
+          Your key is stored locally in Chrome and never sent anywhere except OpenAI.
+        </p>
+        <div class="input-wrapper">
+          <input
+            type="password"
+            id="api-key"
+            class="settings-input"
+            placeholder="sk-proj-..."
+            autocomplete="off"
+            spellcheck="false"
+          />
+          <button class="toggle-btn" id="toggle-visibility" title="Show/hide key">👁</button>
+        </div>
+
+        <div class="key-status hidden" id="key-status"></div>
+      </div>
+
+      <div class="settings-actions">
+        <button class="save-btn" id="save-btn">Save Key</button>
+        <button class="clear-btn" id="clear-btn">Clear Key</button>
+      </div>
+
+      <div class="save-feedback hidden" id="save-feedback">✅ API key saved!</div>
+      <div class="clear-feedback hidden" id="clear-feedback">🗑 API key cleared.</div>
+
+      <div class="settings-footer">
+        <a href="https://platform.openai.com/api-keys" target="_blank">
+          Get your OpenAI API key →
+        </a>
+      </div>
+    </div>
+    <script src="settings.js"></script>
+  </body>
+</html>

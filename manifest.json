@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "EDS Block Assistant",
+  "version": "1.0.0",
+  "description": "AI-powered block table generator for AEM Edge Delivery Services",
+  "permissions": [
+    "activeTab",
+    "clipboardWrite",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://da.live/*",
+    "https://api.github.com/*",
+    "https://api.openai.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "options_page": "settings.html"
+}
